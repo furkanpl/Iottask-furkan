@@ -1,14 +1,14 @@
 # C4 Architecture
 
-The diagrams follow the [C4 model](https://c4model.com/). Editable source: [c4/ColdChain-C4.drawio](c4/ColdChain-C4.drawio).
+The diagrams follow the [C4 model](https://c4model.com/). Editable source: [ColdChain-C4.drawio](ColdChain-C4.drawio).
 
 ## Level 1: System Context
 
-![System Context diagram](c4/c4-system-context.png)
+![System Context diagram](c4-system-context.png)
 
 ## Level 2: Containers
 
-![Container diagram](c4/c4-container.png)
+![Container diagram](c4-container.png)
 
 ## Key decisions
 
